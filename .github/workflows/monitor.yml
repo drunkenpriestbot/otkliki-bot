@@ -76,6 +76,7 @@ jobs:
           GROQ_API_KEY_9: ${{ secrets.GROQ_API_KEY_9 }}
         run: |
           python monitor_telegram.py > tg_candidates.json
+          python dump_all.py tg_candidates.json || true  # все сообщения до фильтра — для облака Стаса
           python merge_candidates.py tg_candidates.json > candidates.json
           python classify.py < candidates.json > classified.json
           python preview_notify.py < classified.json
@@ -107,6 +108,7 @@ jobs:
           [ -d pending ] && git add pending/
           [ -f classify_cache.json ] && git add classify_cache.json
           [ -f unclassified.json ] && git add unclassified.json
+          [ -f all_recent.json ] && git add all_recent.json
           git diff --quiet --cached || git commit -m "chore: update seen.json/pending/classify_cache.json"
 
           # Эти файлы — самопополняемые, без единственно верной версии; при
