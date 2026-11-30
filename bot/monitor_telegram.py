@@ -66,6 +66,42 @@ CHANNELS = [
     "ru_montage_pins",
 ]
 
+# 30.11.2026 (для облака Стаса): шумные чаты монтажёров — читаются ОТДЕЛЬНО и идут только в
+# extra_candidates.json → dump_all.py → all_recent.json. В classify.py/карточки бота НЕ попадают,
+# в seen.json не пишутся (там ~1000 сообщений в день — раздули бы его). Читаем всё новое с прошлого
+# прогона по номеру сообщения (extra_state.json), а не «последние 30» — иначе терялось бы до 90%.
+# Любая ошибка здесь не трогает основной поток бота.
+EXTRA_CHATS = ["MontageChatGbr"]
+EXTRA_STATE = Path(__file__).parent / "extra_state.json"
+EXTRA_OUT = Path(__file__).parent / "extra_candidates.json"
+EXTRA_MAX = 400  # за один прогон (15 мин) в чате обычно 10–30 сообщений
+
+
+async def fetch_extra(client: TelegramClient) -> None:
+    state = json.loads(EXTRA_STATE.read_text()) if EXTRA_STATE.exists() else {}
+    cards = []
+    for chat in EXTRA_CHATS:
+        last = state.get(chat, 0)
+
+        async def collect():
+            # первый запуск — без истории, только 50 последних
+            return [m async for m in client.iter_messages(chat, min_id=last, limit=EXTRA_MAX if last else 50)]
+        try:
+            msgs = await asyncio.wait_for(collect(), timeout=CHANNEL_TIMEOUT)
+        except Exception as e:
+            print(f"Доп. чат {chat}: {e}", file=sys.stderr)
+            continue
+        for m in msgs:
+            if m.text:
+                cards.append({"id": f"{chat}:{m.id}", "description": m.text.strip(),
+                              "url": f"https://t.me/{chat}/{m.id}", "reply": bool(m.reply_to), "extra": True})
+        if msgs:
+            state[chat] = max(m.id for m in msgs)
+    EXTRA_STATE.write_text(json.dumps(state))
+    EXTRA_OUT.write_text(json.dumps(cards, ensure_ascii=False))
+    print(f"Доп. чаты: {len(cards)} сообщений", file=sys.stderr)
+
+
 # Сколько последних сообщений проверять за один прогон в каждом канале —
 # достаточно для интервала между запусками, не вытаскивать всю историю.
 MESSAGES_PER_CHANNEL = 30
@@ -155,6 +191,10 @@ async def run() -> list[dict]:
     await asyncio.wait_for(client.connect(), timeout=CONNECT_TIMEOUT)
     try:
         new_cards = await fetch_new(client, seen)
+        try:
+            await fetch_extra(client)
+        except Exception as e:  # доп. чаты не должны ронять основной поток
+            print(f"Доп. чаты упали: {e}", file=sys.stderr)
     finally:
         await client.disconnect()
     return new_cards
