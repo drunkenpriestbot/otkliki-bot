@@ -1,10 +1,5 @@
 [
 {
-"id": "MontageChatGbr:558676",
-"description": "ахаххахаха",
-"url": "https://t.me/MontageChatGbr/558676"
-},
-{
 "id": "MontageChatGbr:558673",
 "description": "придется ебашить",
 "url": "https://t.me/MontageChatGbr/558673"
@@ -1998,5 +1993,10 @@
 "id": "MontageChatGbr:558943",
 "description": "Киньте пж офф сайт клода",
 "url": "https://t.me/MontageChatGbr/558943"
+},
+{
+"id": "jetlagchat:253267",
+"description": "👋 [Katy Jackson](tg://user?id=8815296318) (@katyjackson), добро пожаловать в JETLAG CHAT!\n\nНажми кнопку ниже, чтобы пройти верификацию в личке бота (займёт секунду). У тебя есть **5 минут**.",
+"url": "https://t.me/jetlagchat/253267"
 }
 ]
