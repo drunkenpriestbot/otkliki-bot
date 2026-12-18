@@ -1,10 +1,5 @@
 [
 {
-"id": "KinoMastery:59548",
-"description": "Ку, нужно перерубать фуру дров, за цену договоримся",
-"url": "https://t.me/KinoMastery/59548"
-},
-{
 "id": "KinoMastery:59547",
 "description": "Кто может уделить немного времени в ближайшие дни? Желательно на полдня, с меня 4500. Пишите",
 "url": "https://t.me/KinoMastery/59547"
@@ -1998,5 +1993,10 @@
 "id": "MontageChatGbr:565788",
 "description": "на оценочку",
 "url": "https://t.me/MontageChatGbr/565788"
+},
+{
+"id": "jetlagchat:254284",
+"description": "👋 [Raja Parui](tg://user?id=7566202062), добро пожаловать в JETLAG CHAT!\n\nНажми кнопку ниже, чтобы пройти верификацию в личке бота (займёт секунду). У тебя есть **5 минут**.",
+"url": "https://t.me/jetlagchat/254284"
 }
 ]
