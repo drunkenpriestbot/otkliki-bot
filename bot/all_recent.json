@@ -1,15 +1,5 @@
 [
 {
-"id": "MontageChatGbr:567861",
-"description": "Пришлось чистить диск через восстановление",
-"url": "https://t.me/MontageChatGbr/567861"
-},
-{
-"id": "MontageChatGbr:567860",
-"description": "У меня была такая хуйня",
-"url": "https://t.me/MontageChatGbr/567860"
-},
-{
 "id": "MontageChatGbr:567856",
 "description": "Чисто самое банально предположение",
 "url": "https://t.me/MontageChatGbr/567856"
@@ -1998,5 +1988,15 @@
 "id": "cam_mtg:10033",
 "description": "Добрый день! в Ивент Агентство ищем креативных сотрудников для организации квестов для наших гостей, работаем по всей стране. Оплата еженедельно, возможны авансы",
 "url": "https://t.me/cam_mtg/10033"
+},
+{
+"id": "theClapperChat:108503",
+"description": "[**Мария Орлова**](tg://user?id=9293422314), добро пожаловать в группу Шапка чат.\n\nОбращаем внимание, что свое резюме можно оставлять не чаще 1 раза в неделю. \n\n\n@ChatKeeperBot – профессиональный бот-помощник для модерации групп Telegram.",
+"url": "https://t.me/theClapperChat/108503"
+},
+{
+"id": "jetlagchat:254445",
+"description": "👋 [nasir hossain](tg://user?id=9047921573), добро пожаловать в JETLAG CHAT!\n\nНажми кнопку ниже, чтобы пройти верификацию в личке бота (займёт секунду). У тебя есть **5 минут**.",
+"url": "https://t.me/jetlagchat/254445"
 }
 ]
