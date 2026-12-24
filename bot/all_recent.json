@@ -1,10 +1,5 @@
 [
 {
-"id": "MontageChatGbr:572728",
-"description": "самый популряный",
-"url": "https://t.me/MontageChatGbr/572728"
-},
-{
 "id": "MontageChatGbr:572727",
 "description": "а ваще вот @idbot",
 "url": "https://t.me/MontageChatGbr/572727"
@@ -1998,5 +1993,10 @@
 "id": "MontageChatGbr:572908",
 "description": "Салам братва",
 "url": "https://t.me/MontageChatGbr/572908"
+},
+{
+"id": "theClapperChat:108787",
+"description": "[**Лера Колесникова 👾**](tg://user?id=9184327691), добро пожаловать в группу Шапка чат.\n\nОбращаем внимание, что свое резюме можно оставлять не чаще 1 раза в неделю. \n\n\n@ChatKeeperBot – профессиональный бот-помощник для модерации групп Telegram.",
+"url": "https://t.me/theClapperChat/108787"
 }
 ]
