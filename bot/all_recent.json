@@ -1,10 +1,5 @@
 [
 {
-"id": "MontageChatGbr:572681",
-"description": "В excel таблице",
-"url": "https://t.me/MontageChatGbr/572681"
-},
-{
 "id": "MontageChatGbr:572680",
 "description": "У одного типа я веду учет видео/цена",
 "url": "https://t.me/MontageChatGbr/572680"
@@ -1998,5 +1993,10 @@
 "id": "MontageChatGbr:572840",
 "description": "Поделитесь :)",
 "url": "https://t.me/MontageChatGbr/572840"
+},
+{
+"id": "theClapperChat:108777",
+"description": "[**Egor**](tg://user?id=7924593209), добро пожаловать в группу Шапка чат.\n\nОбращаем внимание, что свое резюме можно оставлять не чаще 1 раза в неделю. \n\n\n@ChatKeeperBot – профессиональный бот-помощник для модерации групп Telegram.",
+"url": "https://t.me/theClapperChat/108777"
 }
 ]
