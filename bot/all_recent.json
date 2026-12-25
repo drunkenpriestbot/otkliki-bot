@@ -1,10 +1,5 @@
 [
 {
-"id": "MontageChatGbr:572747",
-"description": "каждый айди видно",
-"url": "https://t.me/MontageChatGbr/572747"
-},
-{
 "id": "MontageChatGbr:572744",
 "description": "Омагадность",
 "url": "https://t.me/MontageChatGbr/572744"
@@ -1998,5 +1993,10 @@
 "id": "theClapperChat:108796",
 "description": "[**Ahmed**](tg://user?id=6773764294), добро пожаловать в группу Шапка чат.\n\nОбращаем внимание, что свое резюме можно оставлять не чаще 1 раза в неделю. \n\n\n@ChatKeeperBot – профессиональный бот-помощник для модерации групп Telegram.",
 "url": "https://t.me/theClapperChat/108796"
+},
+{
+"id": "theClapperChat:108797",
+"description": "[**Kaif kaif**](tg://user?id=8350548792), добро пожаловать в группу Шапка чат.\n\nОбращаем внимание, что свое резюме можно оставлять не чаще 1 раза в неделю. \n\n\n@ChatKeeperBot – профессиональный бот-помощник для модерации групп Telegram.",
+"url": "https://t.me/theClapperChat/108797"
 }
 ]
