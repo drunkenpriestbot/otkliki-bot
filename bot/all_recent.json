@@ -1,15 +1,5 @@
 [
 {
-"id": "MontageChatGbr:580130",
-"description": "спирт этиловый 96%",
-"url": "https://t.me/MontageChatGbr/580130"
-},
-{
-"id": "MontageChatGbr:580127",
-"description": "я подумал пиво",
-"url": "https://t.me/MontageChatGbr/580127"
-},
-{
 "id": "MontageChatGbr:580126",
 "description": "я подумал о другом",
 "url": "https://t.me/MontageChatGbr/580126"
@@ -1998,5 +1988,15 @@
 "id": "MontageChatGbr:580651",
 "description": "ну, чтобы и ты мог заработать и я",
 "url": "https://t.me/MontageChatGbr/580651"
+},
+{
+"id": "MontageChatGbr:580705",
+"description": "Это будет мой новый калаш",
+"url": "https://t.me/MontageChatGbr/580705"
+},
+{
+"id": "MontageChatGbr:580691",
+"description": "григорий вы мужчина",
+"url": "https://t.me/MontageChatGbr/580691"
 }
 ]
